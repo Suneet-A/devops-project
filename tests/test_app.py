@@ -9,7 +9,7 @@ class TestApp(unittest.TestCase):
     def test_crud(self):
         data=dict(title='Lunch',kind='Expense',category='Food',amount='100',day='2026-12-02')
         self.client.post('/save',data=data); row=query('SELECT * FROM transactions',fetch=True)[0]
-        self.assertIn(b'Lunch',self.client.get('/').data)
+        self.assertIn(b'Lunch',self.client.get('/?month=all').data)
         self.client.post('/save',data=dict(data,id=row['id'],amount='200'))
         self.assertEqual(float(query('SELECT * FROM transactions',fetch=True)[0]['amount']),200)
         self.client.post('/delete/'+str(row['id'])); self.assertEqual(query('SELECT * FROM transactions',fetch=True),[])

@@ -40,3 +40,6 @@ Deploy the Dockerfile to a container hosting service and configure DB_HOST, DB_U
 
 ## Viva
 Git tracks source changes; GitHub hosts the repository; Actions automates tests and builds; Docker packages dependencies; Compose coordinates web and database containers; volumes persist MySQL data. Demonstrate adding, editing, filtering and deleting a transaction, then show the workflow and running containers.
+
+## Version 2
+Monthly/all-time cash flow, decimal aggregation, category budgets, manually tracked savings goals, transaction search and CSV export, responsive theme. Existing transactions table is unchanged; two tables are created on startup. Local demo only; do not expose publicly with demo credentials. Goal balances are not linked to transactions.
